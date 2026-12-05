@@ -1,2 +1,3 @@
-# CPP
-Learning CPP 
+# C Language 
+
+Assignments and codes 
